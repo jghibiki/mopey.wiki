@@ -1,1 +1,0 @@
-This section is for planning out the implementation of mopey. This includes, system architecture and brainstorming.
